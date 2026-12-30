@@ -2,7 +2,7 @@
 
 ### B.Tech Student | CSE (AI & ML) | Aspiring Software Developer
 
-I'm a computer science student interested in building practical applications and understanding how technology works. I learn best by experimenting, developing projects, and improving them step by step.
+I'm a computer science student interested in building practical applications and understanding how technology works. I learn through coursework, experiments, and projects, improving step by step.
 
 My current interests include **Python development, Artificial Intelligence & Machine Learning, cloud computing, and cybersecurity**.
 
@@ -11,29 +11,29 @@ My current interests include **Python development, Artificial Intelligence & Mac
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech student in Computer Science and Engineering (AI & ML)
-- 🧩 Building projects to strengthen my programming and problem-solving skills
-- 🐍 Working with Python and Flask for application development
-- 🤖 Exploring AI/ML concepts and AI-powered applications
-- ☁️ Learning AWS, cloud fundamentals, and application deployment
-- 🔐 Developing an understanding of cybersecurity and secure coding
-- 🌱 Focused on consistent learning, practical experience, and internship preparation
+- 🧩 Building projects to strengthen programming and problem-solving
+- 🐍 Learning Python and Flask through hands-on practice
+- 🤖 Studying AI/ML foundations and practical applications
+- ☁️ Learning AWS and cloud deployment
+- 🔐 Exploring cybersecurity and secure coding
+- 🌱 Preparing for internships through consistent learning and project work
 
 ## 🛠️ Skills & Technologies
 
 | Area | Technologies |
 |---|---|
 | Programming | Python |
-| Web Development | HTML, CSS, JavaScript (fundamentals), Flask |
+| Web Development | HTML, CSS, JavaScript fundamentals, Flask |
 | Tools | Git, GitHub, VS Code |
-| Cloud | AWS (learning and hands-on practice) |
-| Exploring | Artificial Intelligence, Machine Learning, Cybersecurity |
+| Cloud | AWS — learning and hands-on practice |
+| Exploring | AI, Machine Learning, Cybersecurity |
 
-*I'm continuously developing these skills through coursework, practice, and personal projects.*
+*Skills listed here reflect current learning and project exposure, not professional mastery.*
 
 ## 🚀 Featured Projects
 
-### [CaptureMoments](https://github.com/sujithdesireddy/CAPTUREMOMENTS)
-A Flask-based photographer discovery and booking web application. Built to explore web development, application structure, and deployment.
+### [CaptureMoments](https://github.com/sujithdesireddy-ctrl/Capturemoments)
+A Flask-based photographer discovery and booking web application.
 
 - **Tech:** Python, Flask, HTML, CSS
 - **Live demo:** [capturemoments-joai.onrender.com](https://capturemoments-joai.onrender.com/)
@@ -43,21 +43,21 @@ A personal assistant project exploring an interactive web interface, assistant f
 
 - **Tech:** Python, JavaScript, HTML, CSS, Gemini API integration
 
-## 📚 Learning & Practice
+## 📚 Learning Repositories
 
-These repositories document my progress as I learn and build:
+These repositories have different purposes and form my learning roadmap:
 
-- [Python Development Lab](https://github.com/sujithdesireddy/python-development-lab) — Python exercises, programming concepts, scripts, and mini-projects.
-- [AI & ML Learning Lab](https://github.com/sujithdesireddy/ai-ml-learning-lab) — Learning notes, experiments, algorithms, and practical AI/ML implementations.
-- [Python Practice](https://github.com/sujithdesireddy/python-practice) — Additional Python practice and problem-solving.
+- [Python Practice](https://github.com/sujithdesireddy/python-practice) — structured Python lessons, exercises, and beginner-to-intermediate mini-projects.
+- [Python Development Lab](https://github.com/sujithdesireddy/python-development-lab) — applied development labs covering debugging, files, APIs, databases, testing, and project workflows.
+- [AI & ML Learning Lab](https://github.com/sujithdesireddy/ai-ml-learning-lab) — foundations in mathematics, NumPy, Pandas, visualisation, machine learning, and introductory deep learning.
 
 ## 🎯 What I'm Working Towards
 
-- Building a strong foundation in Python, data structures, and problem-solving.
-- Developing useful, well-structured software projects.
-- Gaining hands-on experience with AI/ML and AWS cloud services.
-- Understanding cybersecurity principles and secure development practices.
-- Preparing for internships and future opportunities in software and technology.
+- Strengthening Python, data structures, and problem-solving.
+- Building useful, well-structured software projects.
+- Gaining practical experience with AI/ML and AWS.
+- Understanding cybersecurity and secure development.
+- Preparing for internships and future opportunities in technology.
 
 ## 🤝 Connect
 
