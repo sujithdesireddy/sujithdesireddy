@@ -32,7 +32,7 @@ My current interests include **Python development, Artificial Intelligence & Mac
 
 ## 🚀 Featured Projects
 
-### [CaptureMoments](https://github.com/sujithdesireddy-ctrl/Capturemoments)
+### [CaptureMoments](https://github.com/sujithdesireddy/CAPTUREMOMENTS)
 A Flask-based photographer discovery and booking web application.
 
 - **Tech:** Python, Flask, HTML, CSS
